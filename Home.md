@@ -1,3 +1,9 @@
+# JackJack 1.6
+![image](https://user-images.githubusercontent.com/56131910/159830638-91b03564-7c51-448d-9b92-cf34b4e5c9c9.png)
+
+![image](https://user-images.githubusercontent.com/56131910/159830732-391fbc97-42bc-4cc1-8873-370f7eb260d5.png)
+
+
 # JackJack 1.3
 ![jj-1 3-demo](https://user-images.githubusercontent.com/56131910/158125400-dd507318-5fa8-4fd2-af0a-ea8a9a09f8d5.gif)
 ![image](https://user-images.githubusercontent.com/56131910/158125761-6a8a9cc7-cd63-4059-bf05-bb8a53b3d86b.png)
